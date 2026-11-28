@@ -20,7 +20,7 @@
           <ul>
             <li>Nonchalant but shy.</li>
             <li>Perfectionist</li>
-            <li>Currently exploring: Scraping and making API of it.</li>
+            <li>Currently exploring: Scraping and making API out of it.</li>
           </ul>
         </div>
         <p>
