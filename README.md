@@ -33,7 +33,7 @@
         </p>
       </td>
       <td align="center" valign="middle">
-        <img alt="avatar" height="160" src="https://i.imgur.com/EkrtPAx.jpeg" />
+        <img alt="avatar" height="160" src="https://i.imgur.com/uEwbzNd.jpeg" />
       </td>
     </tr>
   </table>
