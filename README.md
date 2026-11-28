@@ -1,16 +1,64 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm 한수영</h1>
+<p align="center">Programmer • Gamer • AI Engineer</p>
 
-<!--
-**SeraphimTeam/SeraphimTeam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://github.com/SeraphimTeam">
+    <img src="https://komarev.com/ghpvc/?username=SeraphimTeam&label=Profile%20views&color=1f6feb&style=flat" alt="profile views" />
+  </a>
+  <a href="https://github.com/SeraphimTeam?tab=followers">
+    <img src="https://img.shields.io/github/followers/SeraphimTeam?label=Followers&style=flat&color=1f6feb" alt="followers" />
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack-7aa2f7?style=flat" alt="focus" />
+</p>
 
-Here are some ideas to get you started:
+<div align="center">
+  <table>
+    <tr>
+      <td align="center" valign="middle">
+        <h3>About me</h3>
+        <div align="left">
+          <ul>
+            <li>Nonchalant but shy.</li>
+            <li>Perfectionist</li>
+            <li>Currently exploring: Scraping and making API of it.</li>
+          </ul>
+        </div>
+        <p>
+          <a href="https://youtube.com/Dandy3" target="_blank" rel="noopener noreferrer">
+            <img height="30" src="https://img.shields.io/badge/YouTube-FF0000?logo=youtube&logoColor=white&style=for-the-badge" alt="YouTube" />
+          </a>
+          <a href="https://discordapp.com/users/353484123144192000/" target="_blank" rel="noopener noreferrer">
+            <img height="30" src="https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white&style=for-the-badge" alt="Discord" />
+          </a>
+        </p>
+      </td>
+      <td align="center" valign="middle">
+        <img alt="avatar" height="160" src="https://i.imgur.com/EkrtPAx.jpeg" />
+      </td>
+    </tr>
+  </table>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h3>I DO</h3>
+<p>
+  <img src="https://img.shields.io/badge/JavaScript-000?logo=javascript&logoColor=F7DF1E&style=for-the-badge" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-000?logo=typescript&logoColor=3178C6&style=for-the-badge" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/React-000?logo=react&logoColor=61DAFB&style=for-the-badge" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs&logoColor=white&style=for-the-badge" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Tailwind-000?logo=tailwindcss&logoColor=06B6D4&style=for-the-badge" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Node.js-000?logo=nodedotjs&logoColor=5FA04E&style=for-the-badge" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Python-000?logo=python&logoColor=3776AB&style=for-the-badge" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-000?logo=fastapi&logoColor=009688&style=for-the-badge" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000?logo=postgresql&logoColor=4169E1&style=for-the-badge" alt="PostgreSQL" />
+</p>
+
+<h3>GitHub stats</h3>
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=SeraphimTeam&show_icons=true&include_all_commits=true&count_private=true&theme=transparent&hide_border=false" alt="GitHub stats" />
+  <img height="150" src="https://streak-stats.demolab.com?user=SeraphimTeam&theme=tokyonight&hide_border=false&date_format=j%20M%5B%20Y%5D" alt="GitHub streak" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs?username=SeraphimTeam&layout=compact&langs_count=8&theme=transparent&hide_border=false" alt="Top languages" />
+</div>
+
+<p align="center">
+  <sub>The code works perfectly fine until the client actually using it.</sub>
+</p>
