@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm 한수영</h1>
-<p align="center">Programmer • Gamer • AI Engineer</p>
+<p align="center">Programmer • Gamer</p>
 
 <p align="center">
   <a href="https://github.com/SeraphimTeam">
